@@ -8,8 +8,8 @@ namespace Leason1
 {
     public class MMath:Math
     {
-        void test() {
-            factorial[5]
+        public void test() {
+            factorial(7);
         }
     }
 }

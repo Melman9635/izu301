@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Leason2
 {
-    internal class HMath:Leason1.MMath
+    internal class HMath : Leason1.MMath
     {
 
     }
